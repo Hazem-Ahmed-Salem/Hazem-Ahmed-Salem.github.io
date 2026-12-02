@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <!-- SEO Meta Tags -->
+    <title>Market Website — Full-Stack E-Commerce Platform | Hazem Ahmed Salem</title>
+    <meta name="title" content="Market Website — Full-Stack E-Commerce Platform | Hazem Ahmed Salem">
+    <meta name="description" content="A Django and Django REST Framework e-commerce platform supporting customer shopping workflows, checkout, order tracking, and role-based administrative operations.">
+    <meta name="author" content="Hazem Ahmed Salem">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://hazem-ahmed-salem.github.io/projects/market-website/">
+    <meta property="og:title" content="Market Website — Full-Stack E-Commerce Platform | Hazem Ahmed Salem">
+    <meta property="og:description" content="A Django and Django REST Framework e-commerce platform supporting customer shopping workflows, checkout, order tracking, and role-based administrative operations.">
+    <meta property="og:image" content="../../assets/images/linkedin-banner.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Market Website — Full-Stack E-Commerce Platform | Hazem Ahmed Salem">
+    <meta property="twitter:description" content="A Django and Django REST Framework e-commerce platform supporting customer shopping workflows, checkout, order tracking, and role-based administrative operations.">
+    <meta property="twitter:image" content="../../assets/images/linkedin-banner.webp">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../../css/reset.css">
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/sections.css">
+    <link rel="stylesheet" href="../../css/projects.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+</head>
+<body data-project-slug="market-website">
+    <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+    <!-- Navigation Header -->
+    <header class="header-nav" id="main-header">
+        <div class="container nav-container">
+            <a href="../../index.html" class="nav-logo" aria-label="Hazem Salem Home">
+                <span>HAZEM SALEM</span>
+                <span class="nav-logo-tag">BACKEND</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="../../index.html#about" class="nav-link">About</a>
+                <a href="../../index.html#stack" class="nav-link">Stack</a>
+                <a href="../index.html" class="nav-link active">Projects</a>
+                <a href="../../index.html#education" class="nav-link">Education</a>
+                <a href="../../index.html#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://github.com/Hazem-Ahmed-Salem" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="GitHub Profile">
+                    <span>GitHub</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <button type="button" class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-backdrop" aria-hidden="true"></div>
+    <div class="mobile-nav-menu" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+        <a href="../../index.html#about" class="nav-link">About</a>
+        <a href="../../index.html#stack" class="nav-link">Technical Stack</a>
+        <a href="../index.html" class="nav-link active">All Projects</a>
+        <a href="../../index.html#education" class="nav-link">Education</a>
+        <a href="../../index.html#contact" class="nav-link">Contact</a>
+        <a href="https://github.com/Hazem-Ahmed-Salem" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top: 1.5rem;">
+            <span>GitHub Profile</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+    </div>
+
+    <main id="main-content">
+        <div id="project-detail-container">
+            <!-- Project Hero -->
+            <section class="project-detail-hero">
+                <div class="container" id="project-hero-mount">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <a href="../../index.html">Home</a>
+                        <span class="breadcrumbs-sep">/</span>
+                        <a href="../index.html">Projects</a>
+                        <span class="breadcrumbs-sep">/</span>
+                        <span class="breadcrumbs-current">Market Website</span>
+                    </nav>
+
+                    <div class="detail-badge-group">
+                        
+        <span class="tag tag-accent" style="font-weight: 600;">
+            Full-Stack Applications
+        </span>
+    
+                        
+        <span class="card-status status-info">
+            In Development
+        </span>
+    
+                        
+                    </div>
+
+                    <h1 class="detail-title">Market Website — Full-Stack E-Commerce Platform</h1>
+                    <p class="detail-subtitle">Full-stack Django & DRF e-commerce platform with product management, shopping cart, order workflows, and role-based admin tools.</p>
+
+                    <div class="detail-hero-actions">
+                        
+                        
+        <a href="https://github.com/Hazem-Ahmed-Salem/Market-Website" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="View Source on GitHub">
+            <span>View Source Code</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+    
+                        <a href="../index.html" class="btn btn-ghost btn-sm">
+                            <span>&larr; All Projects</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Content Layout -->
+            <div class="container project-detail-layout">
+                <div class="detail-content-column" id="project-content-mount">
+                    
+            <!-- Media Showcase -->
+            <section class="detail-block" id="preview">
+                <div class="detail-block-header">
+                    <span class="block-num">PREVIEW</span>
+                    <h2>Visual Interface &amp; Showcase</h2>
+                </div>
+                <div class="detail-media-showcase" id="detail-media-showcase">
+                    <div class="detail-media-header">
+                        <span>INTERFACE PREVIEW // MARKET WEBSITE</span>
+                        <div class="code-dots"><span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span></div>
+                    </div>
+                    <div class="detail-media-frame">
+                        <img src="../../assets/images/market-website/01-home.png" alt="ShopEasy storefront homepage with hero banner and category cards" class="detail-media-main-img" id="detail-main-img" loading="lazy" onerror="document.getElementById('preview')?.remove();" />
+                    </div>
+                    <div class="detail-media-caption" id="detail-image-caption">Storefront Home — Hero Banner & Shop by Category</div>
+                    
+            <div class="detail-gallery-thumbnails" role="tablist" aria-label="Project screenshot thumbnails">
+                
+                    <button type="button" class="detail-thumb-btn active" data-src="../../assets/images/market-website/01-home.png" data-alt="ShopEasy storefront homepage with hero banner and category cards" data-caption="Storefront Home — Hero Banner & Shop by Category" aria-label="Select preview 1">
+                        <img src="../../assets/images/market-website/01-home.png" alt="ShopEasy storefront homepage with hero banner and category cards" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/02-all-products.png" data-alt="ShopEasy all products catalog grid with pricing and Add to Cart actions" data-caption="All Products Catalog — 4-Column Product Grid" aria-label="Select preview 2">
+                        <img src="../../assets/images/market-website/02-all-products.png" alt="ShopEasy all products catalog grid with pricing and Add to Cart actions" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/03-category-electronics.png" data-alt="ShopEasy filtered Electronics category listing" data-caption="Category Filter — Electronics Listing" aria-label="Select preview 3">
+                        <img src="../../assets/images/market-website/03-category-electronics.png" alt="ShopEasy filtered Electronics category listing" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/04-product-detail.png" data-alt="ShopEasy product detail page for Samsung 49-Inch Curved Gaming Monitor" data-caption="Product Detail — Specifications, Stock & Add to Cart" aria-label="Select preview 4">
+                        <img src="../../assets/images/market-website/04-product-detail.png" alt="ShopEasy product detail page for Samsung 49-Inch Curved Gaming Monitor" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/05-wishlist.png" data-alt="ShopEasy user wishlist page showing saved products" data-caption="My Wishlist — Saved Items & Quick Cart Actions" aria-label="Select preview 5">
+                        <img src="../../assets/images/market-website/05-wishlist.png" alt="ShopEasy user wishlist page showing saved products" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/06-cart.png" data-alt="ShopEasy shopping cart page with line items and total" data-caption="Shopping Cart — Line Items, Quantities & Checkout CTA" aria-label="Select preview 6">
+                        <img src="../../assets/images/market-website/06-cart.png" alt="ShopEasy shopping cart page with line items and total" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/07-checkout.png" data-alt="ShopEasy split-card checkout page with order summary and delivery form" data-caption="Checkout — Order Summary, VAT & Delivery Payment" aria-label="Select preview 7">
+                        <img src="../../assets/images/market-website/07-checkout.png" alt="ShopEasy split-card checkout page with order summary and delivery form" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/08-order-tracking.png" data-alt="ShopEasy order tracking and details page" data-caption="Order Tracking — Purchased Items & Status" aria-label="Select preview 8">
+                        <img src="../../assets/images/market-website/08-order-tracking.png" alt="ShopEasy order tracking and details page" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/09-user-profile.png" data-alt="ShopEasy user profile dashboard with metrics and recent orders table" data-caption="User Profile Dashboard — Account Metrics & Recent Orders" aria-label="Select preview 9">
+                        <img src="../../assets/images/market-website/09-user-profile.png" alt="ShopEasy user profile dashboard with metrics and recent orders table" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/10-manager-dashboard.png" data-alt="ShopEasy manager analytics dashboard with sales KPIs, charts, and transactions table" data-caption="Manager Analytics Dashboard — Sales KPIs, Charts & Transactions" aria-label="Select preview 10">
+                        <img src="../../assets/images/market-website/10-manager-dashboard.png" alt="ShopEasy manager analytics dashboard with sales KPIs, charts, and transactions table" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/11-manager-monitor-prices.png" data-alt="ShopEasy manager portal Product Price List with Predict Price action" data-caption="Manager Portal — Monitor Prices & ML Price Prediction" aria-label="Select preview 11">
+                        <img src="../../assets/images/market-website/11-manager-monitor-prices.png" alt="ShopEasy manager portal Product Price List with Predict Price action" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/12-inventory-manager-stock.png" data-alt="ShopEasy inventory manager dashboard showing product stock levels" data-caption="Inventory Manager Portal — Track Stock Levels" aria-label="Select preview 12">
+                        <img src="../../assets/images/market-website/12-inventory-manager-stock.png" alt="ShopEasy inventory manager dashboard showing product stock levels" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/13-inventory-manager-pending-orders.png" data-alt="ShopEasy inventory manager pending orders list with Accept Order actions" data-caption="Inventory Manager Portal — Pending Orders Queue" aria-label="Select preview 13">
+                        <img src="../../assets/images/market-website/13-inventory-manager-pending-orders.png" alt="ShopEasy inventory manager pending orders list with Accept Order actions" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/14-employee-dashboard.png" data-alt="ShopEasy employee dashboard showing newly added products" data-caption="Employee Portal — Newly Added Products & Management" aria-label="Select preview 14">
+                        <img src="../../assets/images/market-website/14-employee-dashboard.png" alt="ShopEasy employee dashboard showing newly added products" loading="lazy" />
+                    </button>
+                
+                    <button type="button" class="detail-thumb-btn " data-src="../../assets/images/market-website/15-driver-dashboard.png" data-alt="ShopEasy driver dashboard showing active delivery order and status actions" data-caption="Driver Portal — Active Delivery Orders" aria-label="Select preview 15">
+                        <img src="../../assets/images/market-website/15-driver-dashboard.png" alt="ShopEasy driver dashboard showing active delivery order and status actions" loading="lazy" />
+                    </button>
+                
+            </div>
+        
+                </div>
+            </section>
+        
+
+                    <!-- 01. Overview -->
+                    <section class="detail-block" id="overview">
+                        <div class="detail-block-header">
+                            <span class="block-num">01</span>
+                            <h2>Project Overview</h2>
+                        </div>
+                        <div class="detail-prose">
+                            <p>Market Website is a full-stack e-commerce application developed as a team project. It provides customers with a complete online shopping experience while equipping staff with administrative tools for managing products, users, inventory, and orders.</p>
+                        </div>
+                    </section>
+
+                    <!-- 02 & 03. Problem & Solution Comparison -->
+                    <div class="detail-problem-solution-grid" id="problem-solution">
+                        <section class="detail-comparison-card card-problem" id="problem">
+                            <div class="detail-block-header">
+                                <span class="block-num">02</span>
+                                <h2>The Problem</h2>
+                            </div>
+                            <div class="detail-prose">
+                                <p>The project needed an integrated e-commerce platform where customers could browse products, manage shopping carts, and track orders, while multiple staff roles could concurrently manage store inventory, deliveries, and operations.</p>
+                            </div>
+                        </section>
+
+                        <section class="detail-comparison-card card-solution" id="solution">
+                            <div class="detail-block-header">
+                                <span class="block-num">03</span>
+                                <h2>Engineering Solution</h2>
+                            </div>
+                            <div class="detail-prose">
+                                <p>Developed frontend and backend functionality using Django 5.2 and Django REST Framework, connecting responsive HTML/CSS/JS templates and REST endpoints to a relational SQLite schema with role-based access control.</p>
+                            </div>
+                        </section>
+                    </div>
+
+                    <!-- 04. Architecture -->
+                    
+            <section class="detail-block" id="architecture">
+                <div class="detail-block-header">
+                    <span class="block-num">04</span>
+                    <h2>System Architecture &amp; Data Flow</h2>
+                </div>
+                <div class="detail-arch-box">
+                    <div class="arch-header">
+                        <span>DJANGO & DRF E-COMMERCE ARCHITECTURE</span>
+                        <div class="code-dots"><span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span></div>
+                    </div>
+                    <div class="arch-flow-diagram">
+                        
+            <div class="arch-node">
+                <div class="arch-node-idx">01</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">Storefront & Admin Templates</div>
+                    <div class="arch-node-desc">Responsive HTML5, CSS3, and JavaScript interfaces for shoppers and store staff.</div>
+                </div>
+            </div>
+        
+            <div class="arch-node">
+                <div class="arch-node-idx">02</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">Django Views & DRF API Layer</div>
+                    <div class="arch-node-desc">Handles product catalog filtering, cart mutations, checkout, and REST endpoints.</div>
+                </div>
+            </div>
+        
+            <div class="arch-node">
+                <div class="arch-node-idx">03</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">Role-Based Auth & Order Workflows</div>
+                    <div class="arch-node-desc">Enforces permissions across customers, managers, inventory staff, and delivery drivers.</div>
+                </div>
+            </div>
+        
+            <div class="arch-node">
+                <div class="arch-node-idx">04</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">SQLite Persistence & ML Insights</div>
+                    <div class="arch-node-desc">Stores catalog, inventory, and order records alongside teammate-built ML recommendations.</div>
+                </div>
+            </div>
+        
+                    </div>
+                </div>
+            </section>
+        
+
+                    <!-- 05. Key Features -->
+                    
+        <section class="detail-block" id="features">
+            <div class="detail-block-header">
+                <span class="block-num">05</span>
+                <h2>Key Technical Features</h2>
+            </div>
+            <ul class="features-checklist">
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>User Authentication: Registration, login, and customer profile management</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Product Catalog: Category browsing, keyword search, and product recommendations</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Shopping Cart: Add/remove items, adjust quantities, and persist cart state</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Order Management: End-to-end checkout, order history, and delivery status tracking</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Administrative Panel: Product CRUD operations, user management, inventory, and sales analytics</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Role-Based Access Control: Dedicated views for managers, inventory managers, employees, drivers, and customers</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Machine Learning Integration: Product recommendation and price prediction modules contributed by a teammate</span>
+                    </li>
+                
+            </ul>
+        </section>
+    
+
+                    <!-- 06. Challenges -->
+                    
+        <section class="detail-block" id="challenges">
+            <div class="detail-block-header">
+                <span class="block-num">06</span>
+                <h2>Engineering Challenges</h2>
+            </div>
+            <div class="challenges-grid">
+                
+                    <div class="challenge-card">
+                        <h3 class="challenge-title">
+                            <span style="color: var(--accent-green);">⚡</span>
+                            Connecting Frontend Interfaces with Backend APIs
+                        </h3>
+                        <div class="challenge-part part-problem">
+                            <span class="challenge-part-label">The Challenge</span>
+                            <p>Coordinating dynamic cart and catalog interactions between vanilla JavaScript/HTML templates and Django/DRF endpoints.</p>
+                        </div>
+                        <div class="challenge-part part-solution">
+                            <span class="challenge-part-label">Engineering Resolution</span>
+                            <p>Standardized JSON response payloads in Django REST Framework views and wired clean fetch handlers for seamless UI updates.</p>
+                        </div>
+                    </div>
+                
+                    <div class="challenge-card">
+                        <h3 class="challenge-title">
+                            <span style="color: var(--accent-green);">⚡</span>
+                            Coupled E-Commerce State & Inventory Workflows
+                        </h3>
+                        <div class="challenge-part part-problem">
+                            <span class="challenge-part-label">The Challenge</span>
+                            <p>Keeping product stock, active shopping carts, checkout validation, and order histories synchronized.</p>
+                        </div>
+                        <div class="challenge-part part-solution">
+                            <span class="challenge-part-label">Engineering Resolution</span>
+                            <p>Structured normalized Django ORM models linking cart items, order line items, and inventory counts with server-side validation at checkout.</p>
+                        </div>
+                    </div>
+                
+                    <div class="challenge-card">
+                        <h3 class="challenge-title">
+                            <span style="color: var(--accent-green);">⚡</span>
+                            Multi-Role Operational Access
+                        </h3>
+                        <div class="challenge-part part-problem">
+                            <span class="challenge-part-label">The Challenge</span>
+                            <p>Supporting distinct operational permissions for managers, inventory staff, delivery drivers, and customers.</p>
+                        </div>
+                        <div class="challenge-part part-solution">
+                            <span class="challenge-part-label">Engineering Resolution</span>
+                            <p>Implemented role-based decorators and permission checks across Django views and administrative dashboards.</p>
+                        </div>
+                    </div>
+                
+            </div>
+        </section>
+    
+
+                    <!-- 07. Learnings -->
+                    
+        <section class="detail-block" id="learnings">
+            <div class="detail-block-header">
+                <span class="block-num">07</span>
+                <h2>What I Learned</h2>
+            </div>
+            <div class="learnings-callout">
+                <div class="learnings-callout-header">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                    <span>Key Takeaways</span>
+                </div>
+                <p>Strengthened practical skills in Django 5.2, Django REST Framework, relational data modeling for e-commerce, and full-stack team collaboration—integrating backend workflows with frontend interfaces and teammate-built machine learning modules.</p>
+            </div>
+        </section>
+    
+                </div>
+
+                <!-- Sticky Metadata Sidebar -->
+                <aside class="detail-sidebar" id="project-sidebar-mount" aria-label="Project Metadata">
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">On This Page</div>
+                        <ul class="sidebar-toc-list">
+                        <li>
+                            <a href="#preview" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">00</span>
+                                <span>Visual Showcase</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#overview" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">01</span>
+                                <span>Project Overview</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#problem-solution" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">02</span>
+                                <span>Problem & Solution</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#architecture" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">04</span>
+                                <span>System Architecture</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#features" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">05</span>
+                                <span>Key Features</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#challenges" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">06</span>
+                                <span>Engineering Challenges</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#learnings" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">07</span>
+                                <span>What I Learned</span>
+                            </a>
+                        </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">Project Metadata</div>
+                        <div class="sidebar-meta-list">
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Domain</span>
+                                <span class="sidebar-meta-value">Full-Stack Applications</span>
+                            </div>
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Status</span>
+                                <span class="sidebar-meta-value">In Development</span>
+                            </div>
+                            
+                            
+                            
+                            
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Repository</span>
+                                <a href="https://github.com/Hazem-Ahmed-Salem/Market-Website" target="_blank" rel="noopener noreferrer" class="sidebar-meta-value" style="color: var(--accent-green); text-decoration: underline;">
+                                    GitHub Repository &rarr;
+                                </a>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">Technologies Used</div>
+                        <div class="card-tech-list" style="margin-top: 0;">
+                            <span class="tag tag-accent">Python</span><span class="tag tag-accent">Django 5.2</span><span class="tag tag-accent">Django REST Framework</span><span class="tag tag-accent">SQLite</span><span class="tag tag-accent">HTML5</span><span class="tag tag-accent">CSS3</span><span class="tag tag-accent">JavaScript</span><span class="tag tag-accent">Pandas</span><span class="tag tag-accent">NumPy</span><span class="tag tag-accent">Scikit-learn</span>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">Technical Highlights</div>
+                        <ul class="sidebar-highlights-list">
+                            <li class="sidebar-highlight-item">Full-stack frontend and backend development with Django 5.2 and DRF</li><li class="sidebar-highlight-item">Core e-commerce workflows: catalog search, cart, checkout, and order tracking</li><li class="sidebar-highlight-item">Role-based administrative interfaces for managers, inventory staff, and drivers</li><li class="sidebar-highlight-item">Team collaboration integrating ML product recommendations and price prediction</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Adjacent Projects Navigation Footer -->
+            <div class="container project-detail-nav-footer" id="project-adjacent-nav-mount">
+                <div class="adjacent-nav-grid">
+                    <a href="../battery-display-profiles/" class="adjacent-nav-card adjacent-prev">
+                        <span class="adjacent-label">&larr; Previous Case Study</span>
+                        <span class="adjacent-title">Battery Display Profiles</span>
+                    </a>
+                    <a href="../personal-blog/" class="adjacent-nav-card adjacent-next">
+                        <span class="adjacent-label">Next Case Study &rarr;</span>
+                        <span class="adjacent-title">Blog Engine</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <span class="mono" style="font-size: 0.825rem; color: var(--text-muted);">&copy; <span id="current-year">2026</span> Hazem Ahmed Salem. Built with standard web technologies.</span>
+            </div>
+            <div class="footer-right">
+                <a href="#main-header" class="btn btn-ghost btn-sm">
+                    <span>Back to Top &uarr;</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module">
+        import { initNavigation } from '../../js/navigation.js';
+        import { initProjectDetail } from '../../js/project-detail.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initNavigation();
+            initProjectDetail('market-website');
+
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+        });
+    </script>
+</body>
+</html>

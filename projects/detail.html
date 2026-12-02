@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <!-- SEO Meta Tags will be hydrated dynamically by js/project-detail.js -->
+    <title>Project Case Study | Hazem Ahmed Salem</title>
+    <meta name="robots" content="index, follow">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../../css/reset.css">
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/sections.css">
+    <link rel="stylesheet" href="../../css/projects.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+</head>
+<body>
+    <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+    <!-- Navigation Header -->
+    <header class="header-nav" id="main-header">
+        <div class="container nav-container">
+            <a href="../../index.html" class="nav-logo" aria-label="Hazem Salem Home">
+                <span>HAZEM SALEM</span>
+                <span class="nav-logo-tag">BACKEND</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="../../index.html#about" class="nav-link">About</a>
+                <a href="../../index.html#stack" class="nav-link">Stack</a>
+                <a href="../index.html" class="nav-link active">Projects</a>
+                <a href="../../index.html#education" class="nav-link">Education</a>
+                <a href="../../index.html#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://github.com/Hazem-Ahmed-Salem" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="GitHub Profile">
+                    <span>GitHub</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <button type="button" class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-backdrop" aria-hidden="true"></div>
+    <div class="mobile-nav-menu" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+        <a href="../../index.html#about" class="nav-link">About</a>
+        <a href="../../index.html#stack" class="nav-link">Technical Stack</a>
+        <a href="../index.html" class="nav-link active">All Projects</a>
+        <a href="../../index.html#education" class="nav-link">Education</a>
+        <a href="../../index.html#contact" class="nav-link">Contact</a>
+        <a href="https://github.com/Hazem-Ahmed-Salem" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top: 1.5rem;">
+            <span>GitHub Profile</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+    </div>
+
+    <main id="main-content">
+        <div id="project-detail-container">
+            <!-- Hero Mount -->
+            <section class="project-detail-hero">
+                <div class="container" id="project-hero-mount">
+                    <p class="mono" style="color: var(--text-muted);">Loading case study...</p>
+                </div>
+            </section>
+
+            <!-- Main Content Layout -->
+            <div class="container project-detail-layout">
+                <div class="detail-content-column" id="project-content-mount">
+                    <!-- Hydrated dynamically -->
+                </div>
+                <aside class="detail-sidebar" id="project-sidebar-mount" aria-label="Project Metadata">
+                    <!-- Hydrated dynamically -->
+                </aside>
+            </div>
+
+            <!-- Adjacent Projects Navigation -->
+            <div class="container project-detail-nav-footer" id="project-adjacent-nav-mount">
+                <!-- Hydrated dynamically -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <span class="mono" style="font-size: 0.825rem; color: var(--text-muted);">&copy; <span id="current-year">2026</span> Hazem Ahmed Salem.</span>
+            </div>
+            <div class="footer-right">
+                <a href="#main-header" class="btn btn-ghost btn-sm">
+                    <span>Back to Top &uarr;</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module">
+        import { initNavigation } from '../../js/navigation.js';
+        import { initProjectDetail } from '../../js/project-detail.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initNavigation();
+            initProjectDetail();
+
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+        });
+    </script>
+</body>
+</html>

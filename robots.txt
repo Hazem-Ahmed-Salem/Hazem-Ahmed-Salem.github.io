@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hazem-ahmed-salem.github.io/sitemap.xml

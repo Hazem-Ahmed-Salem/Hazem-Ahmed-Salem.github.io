@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <!-- SEO Meta Tags -->
+    <title>Battery Display Profiles | Hazem Ahmed Salem</title>
+    <meta name="title" content="Battery Display Profiles | Hazem Ahmed Salem">
+    <meta name="description" content="A native Omarchy 4 and Quickshell plugin that automatically manages monitor refresh rates based on power state. It detects connected displays, preserves their resolution, applies independent AC and battery profiles, and provides an interactive Quattro bar widget for manual control.">
+    <meta name="author" content="Hazem Ahmed Salem">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://hazem-ahmed-salem.github.io/projects/battery-display-profiles/">
+    <meta property="og:title" content="Battery Display Profiles | Hazem Ahmed Salem">
+    <meta property="og:description" content="A native Omarchy 4 and Quickshell plugin that automatically manages monitor refresh rates based on power state. It detects connected displays, preserves their resolution, applies independent AC and battery profiles, and provides an interactive Quattro bar widget for manual control.">
+    <meta property="og:image" content="../../assets/images/linkedin-banner.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Battery Display Profiles | Hazem Ahmed Salem">
+    <meta property="twitter:description" content="A native Omarchy 4 and Quickshell plugin that automatically manages monitor refresh rates based on power state. It detects connected displays, preserves their resolution, applies independent AC and battery profiles, and provides an interactive Quattro bar widget for manual control.">
+    <meta property="twitter:image" content="../../assets/images/linkedin-banner.webp">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../../css/reset.css">
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/sections.css">
+    <link rel="stylesheet" href="../../css/projects.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+</head>
+<body data-project-slug="battery-display-profiles">
+    <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+    <!-- Navigation Header -->
+    <header class="header-nav" id="main-header">
+        <div class="container nav-container">
+            <a href="../../index.html" class="nav-logo" aria-label="Hazem Salem Home">
+                <span>HAZEM SALEM</span>
+                <span class="nav-logo-tag">BACKEND</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="../../index.html#about" class="nav-link">About</a>
+                <a href="../../index.html#stack" class="nav-link">Stack</a>
+                <a href="../index.html" class="nav-link active">Projects</a>
+                <a href="../../index.html#education" class="nav-link">Education</a>
+                <a href="../../index.html#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://github.com/Hazem-Ahmed-Salem" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="GitHub Profile">
+                    <span>GitHub</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <button type="button" class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-backdrop" aria-hidden="true"></div>
+    <div class="mobile-nav-menu" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+        <a href="../../index.html#about" class="nav-link">About</a>
+        <a href="../../index.html#stack" class="nav-link">Technical Stack</a>
+        <a href="../index.html" class="nav-link active">All Projects</a>
+        <a href="../../index.html#education" class="nav-link">Education</a>
+        <a href="../../index.html#contact" class="nav-link">Contact</a>
+        <a href="https://github.com/Hazem-Ahmed-Salem" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top: 1.5rem;">
+            <span>GitHub Profile</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+    </div>
+
+    <main id="main-content">
+        <div id="project-detail-container">
+            <!-- Project Hero -->
+            <section class="project-detail-hero">
+                <div class="container" id="project-hero-mount">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <a href="../../index.html">Home</a>
+                        <span class="breadcrumbs-sep">/</span>
+                        <a href="../index.html">Projects</a>
+                        <span class="breadcrumbs-sep">/</span>
+                        <span class="breadcrumbs-current">Battery Display Profiles</span>
+                    </nav>
+
+                    <div class="detail-badge-group">
+                        
+        <span class="tag tag-accent" style="font-weight: 600;">
+            Systems & Linux
+        </span>
+    
+                        
+        <span class="card-status status-success">
+            Active Open Source
+        </span>
+    
+                        
+        <span class="detail-badge-live" title="Active on production">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Live in Production</span>
+        </span>
+    
+                    </div>
+
+                    <h1 class="detail-title">Battery Display Profiles</h1>
+                    <p class="detail-subtitle">Native Omarchy 4 plugin that automatically switches display refresh rates based on AC or battery power across multiple monitors.</p>
+
+                    <div class="detail-hero-actions">
+                        
+        <a href="https://plugins.omarchy.org/plugin.html?id=hazem.battery.display" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" aria-label="Open Live Demo">
+            <span>Live Demo</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+    
+                        
+        <a href="https://github.com/Hazem-Ahmed-Salem/battery-display-profiles" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="View Source on GitHub">
+            <span>View Source Code</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+    
+                        <a href="../index.html" class="btn btn-ghost btn-sm">
+                            <span>&larr; All Projects</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Content Layout -->
+            <div class="container project-detail-layout">
+                <div class="detail-content-column" id="project-content-mount">
+                    
+            <!-- Media Showcase -->
+            <section class="detail-block" id="preview">
+                <div class="detail-block-header">
+                    <span class="block-num">PREVIEW</span>
+                    <h2>Visual Interface &amp; Showcase</h2>
+                </div>
+                <div class="detail-media-showcase" id="detail-media-showcase">
+                    <div class="detail-media-header">
+                        <span>INTERFACE PREVIEW // BATTERY DISPLAY PROFILES</span>
+                        <div class="code-dots"><span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span></div>
+                    </div>
+                    <div class="detail-media-frame">
+                        <img src="https://raw.githubusercontent.com/Hazem-Ahmed-Salem/battery-display-profiles/master/preview.png" alt="Battery Display Profiles preview" class="detail-media-main-img" id="detail-main-img" loading="lazy" onerror="document.getElementById('preview')?.remove();" />
+                    </div>
+                    <div class="detail-media-caption" id="detail-image-caption" style="display: none;"></div>
+                    
+                </div>
+            </section>
+        
+
+                    <!-- 01. Overview -->
+                    <section class="detail-block" id="overview">
+                        <div class="detail-block-header">
+                            <span class="block-num">01</span>
+                            <h2>Project Overview</h2>
+                        </div>
+                        <div class="detail-prose">
+                            <p>Battery Display Profiles is a native Omarchy 4 plugin designed to make high-refresh-rate displays more power-efficient without sacrificing the user experience when connected to AC power. The plugin reacts to power-state changes and automatically applies separate refresh-rate profiles for AC and battery operation. It also manages multiple monitors independently, preserves the active display resolution, and exposes a native Quattro bar interface for configuring and overriding profiles.</p>
+                        </div>
+                    </section>
+
+                    <!-- 02 & 03. Problem & Solution Comparison -->
+                    <div class="detail-problem-solution-grid" id="problem-solution">
+                        <section class="detail-comparison-card card-problem" id="problem">
+                            <div class="detail-block-header">
+                                <span class="block-num">02</span>
+                                <h2>The Problem</h2>
+                            </div>
+                            <div class="detail-prose">
+                                <p>High-refresh-rate laptop displays can consume unnecessary battery power when running at their maximum refresh rate while unplugged. Manually changing display refresh rates is inconvenient, and external monitors introduce additional complexity because each display may have different resolutions and supported refresh-rate modes.</p>
+                            </div>
+                        </section>
+
+                        <section class="detail-comparison-card card-solution" id="solution">
+                            <div class="detail-block-header">
+                                <span class="block-num">03</span>
+                                <h2>Engineering Solution</h2>
+                            </div>
+                            <div class="detail-prose">
+                                <p>Built a reactive Omarchy and Quickshell plugin that automatically discovers connected displays and associates each monitor with an AC profile and a battery profile. Power-state changes are handled through Quickshell UPower signals, while monitor hotplugging is handled through reactive Quickshell screen signals. The plugin validates available modes, preserves the current resolution, and uses Hyprland IPC to apply only the required display mode change.</p>
+                            </div>
+                        </section>
+                    </div>
+
+                    <!-- 04. Architecture -->
+                    
+            <section class="detail-block" id="architecture">
+                <div class="detail-block-header">
+                    <span class="block-num">04</span>
+                    <h2>System Architecture &amp; Data Flow</h2>
+                </div>
+                <div class="detail-arch-box">
+                    <div class="arch-header">
+                        <span>REACTIVE POWER-AWARE DISPLAY CONTROL</span>
+                        <div class="code-dots"><span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span></div>
+                    </div>
+                    <div class="arch-flow-diagram">
+                        
+            <div class="arch-node">
+                <div class="arch-node-idx">01</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">Power State Detection</div>
+                    <div class="arch-node-desc">Quickshell.Services.UPower exposes the current AC/battery state through reactive signals without polling.</div>
+                </div>
+            </div>
+        
+            <div class="arch-node">
+                <div class="arch-node-idx">02</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">Monitor Discovery</div>
+                    <div class="arch-node-desc">Quickshell.screens reacts to connected and disconnected displays and keeps the configured monitor profiles synchronized with the current hardware.</div>
+                </div>
+            </div>
+        
+            <div class="arch-node">
+                <div class="arch-node-idx">03</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">Profile Reconciliation</div>
+                    <div class="arch-node-desc">Service.qml evaluates each active monitor, selects or validates its AC/battery mode, and maintains the per-monitor application queue.</div>
+                </div>
+            </div>
+        
+            <div class="arch-node">
+                <div class="arch-node-idx">04</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">Mode Validation</div>
+                    <div class="arch-node-desc">DisplayController.qml filters available modes to the active resolution and normalizes refresh rates with floating-point tolerance before applying changes.</div>
+                </div>
+            </div>
+        
+            <div class="arch-node">
+                <div class="arch-node-idx">05</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">Hyprland IPC Dispatch</div>
+                    <div class="arch-node-desc">The plugin uses Hyprland Lua runtime evaluation through hyprctl to update only the target monitor output and mode.</div>
+                </div>
+            </div>
+        
+            <div class="arch-node">
+                <div class="arch-node-idx">06</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">Hardware Verification</div>
+                    <div class="arch-node-desc">After switching modes, the controller queries Hyprland monitor information to verify that the requested display mode was actually applied.</div>
+                </div>
+            </div>
+        
+                    </div>
+                </div>
+            </section>
+        
+
+                    <!-- 05. Key Features -->
+                    
+        <section class="detail-block" id="features">
+            <div class="detail-block-header">
+                <span class="block-num">05</span>
+                <h2>Key Technical Features</h2>
+            </div>
+            <ul class="features-checklist">
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Zero-touch display auto-detection for internal, HDMI, DisplayPort, and USB-C monitors</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Independent AC and battery profiles for every configured monitor</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Strict resolution preservation when changing refresh rates</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Support for rotated and portrait displays</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Smart AC mode selection using the highest available refresh rate at the current resolution</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Smart battery mode selection using the lowest smooth refresh rate while avoiding unsuitable 24/30 Hz modes</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Persistent user-selected refresh-rate profiles stored in Omarchy shell configuration</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Multi-layered self-healing for invalid, missing, or outdated display profiles</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Strict multi-monitor isolation without modifying window layout, scaling, transforms, VRR, or workspace bindings</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Reactive monitor hotplug handling</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Live configuration watching for immediate profile updates</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Native Quattro status bar widget</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Monitor tabs with connection and enabled-state indicators</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Quick manual refresh-rate controls</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Interactive AC and battery profile selectors</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Disconnected-monitor safety</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Automated testing support through the repository test suite</span>
+                    </li>
+                
+            </ul>
+        </section>
+    
+
+                    <!-- 06. Challenges -->
+                    
+        <section class="detail-block" id="challenges">
+            <div class="detail-block-header">
+                <span class="block-num">06</span>
+                <h2>Engineering Challenges</h2>
+            </div>
+            <div class="challenges-grid">
+                
+                    <div class="challenge-card">
+                        <h3 class="challenge-title">
+                            <span style="color: var(--accent-green);">⚡</span>
+                            Power-Aware Display Switching Without Polling
+                        </h3>
+                        <div class="challenge-part part-problem">
+                            <span class="challenge-part-label">The Challenge</span>
+                            <p>A continuously running polling loop would unnecessarily consume resources and undermine the goal of saving battery power.</p>
+                        </div>
+                        <div class="challenge-part part-solution">
+                            <span class="challenge-part-label">Engineering Resolution</span>
+                            <p>Used Quickshell.Services.UPower.onBattery as a reactive signal so the plugin responds directly to power-state changes without timer loops, sleep-based polling, or a separate daemon.</p>
+                        </div>
+                    </div>
+                
+                    <div class="challenge-card">
+                        <h3 class="challenge-title">
+                            <span style="color: var(--accent-green);">⚡</span>
+                            Supporting Multiple Monitors Independently
+                        </h3>
+                        <div class="challenge-part part-problem">
+                            <span class="challenge-part-label">The Challenge</span>
+                            <p>Laptop users may connect external HDMI, DisplayPort, or USB-C monitors with completely different resolutions and refresh-rate capabilities.</p>
+                        </div>
+                        <div class="challenge-part part-solution">
+                            <span class="challenge-part-label">Engineering Resolution</span>
+                            <p>Implemented per-monitor profiles and reconciliation logic that discovers displays dynamically, keeps their settings independent, and applies modes through targeted Hyprland monitor commands.</p>
+                        </div>
+                    </div>
+                
+                    <div class="challenge-card">
+                        <h3 class="challenge-title">
+                            <span style="color: var(--accent-green);">⚡</span>
+                            Changing Refresh Rate Without Changing Resolution
+                        </h3>
+                        <div class="challenge-part part-problem">
+                            <span class="challenge-part-label">The Challenge</span>
+                            <p>A display may support many refresh rates across multiple resolutions, so blindly selecting a refresh rate can accidentally switch the display resolution.</p>
+                        </div>
+                        <div class="challenge-part part-solution">
+                            <span class="challenge-part-label">Engineering Resolution</span>
+                            <p>DisplayController.qml filters available modes against the display’s current resolution before selecting or applying a refresh rate.</p>
+                        </div>
+                    </div>
+                
+                    <div class="challenge-card">
+                        <h3 class="challenge-title">
+                            <span style="color: var(--accent-green);">⚡</span>
+                            Invalid or Outdated Saved Profiles
+                        </h3>
+                        <div class="challenge-part part-problem">
+                            <span class="challenge-part-label">The Challenge</span>
+                            <p>Hardware configurations can change when monitors are replaced, resolutions change, or previously saved refresh modes are no longer available.</p>
+                        </div>
+                        <div class="challenge-part part-solution">
+                            <span class="challenge-part-label">Engineering Resolution</span>
+                            <p>The plugin validates configured modes against the currently available hardware modes and falls back to verified automatically detected defaults instead of applying an invalid configuration.</p>
+                        </div>
+                    </div>
+                
+                    <div class="challenge-card">
+                        <h3 class="challenge-title">
+                            <span style="color: var(--accent-green);">⚡</span>
+                            Safe Hotplug Handling
+                        </h3>
+                        <div class="challenge-part part-problem">
+                            <span class="challenge-part-label">The Challenge</span>
+                            <p>External displays can disappear or reconnect while the plugin is running, requiring configuration state to remain consistent without repeatedly failing display commands.</p>
+                        </div>
+                        <div class="challenge-part part-solution">
+                            <span class="challenge-part-label">Engineering Resolution</span>
+                            <p>Reactive Quickshell screen tracking reconciles connected monitors while preserving disconnected monitor configurations and skipping unavailable displays safely.</p>
+                        </div>
+                    </div>
+                
+            </div>
+        </section>
+    
+
+                    <!-- 07. Learnings -->
+                    
+        <section class="detail-block" id="learnings">
+            <div class="detail-block-header">
+                <span class="block-num">07</span>
+                <h2>What I Learned</h2>
+            </div>
+            <div class="learnings-callout">
+                <div class="learnings-callout-header">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                    <span>Key Takeaways</span>
+                </div>
+                <p>This project provided hands-on experience with Linux desktop internals, the Omarchy plugin architecture, Quickshell and QML, reactive programming, UPower-based power-state events, Hyprland IPC, multi-monitor management, hardware capability validation, persistent configuration, and defensive system-level UI automation.</p>
+            </div>
+        </section>
+    
+                </div>
+
+                <!-- Sticky Metadata Sidebar -->
+                <aside class="detail-sidebar" id="project-sidebar-mount" aria-label="Project Metadata">
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">On This Page</div>
+                        <ul class="sidebar-toc-list">
+                        <li>
+                            <a href="#preview" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">00</span>
+                                <span>Visual Showcase</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#overview" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">01</span>
+                                <span>Project Overview</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#problem-solution" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">02</span>
+                                <span>Problem & Solution</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#architecture" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">04</span>
+                                <span>System Architecture</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#features" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">05</span>
+                                <span>Key Features</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#challenges" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">06</span>
+                                <span>Engineering Challenges</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#learnings" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">07</span>
+                                <span>What I Learned</span>
+                            </a>
+                        </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">Project Metadata</div>
+                        <div class="sidebar-meta-list">
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Domain</span>
+                                <span class="sidebar-meta-value">Systems & Linux</span>
+                            </div>
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Status</span>
+                                <span class="sidebar-meta-value">Active Open Source</span>
+                            </div>
+                            
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Deployment</span>
+                                <span class="sidebar-meta-value status-live-text">
+                                    <span class="live-dot-sm" aria-hidden="true"></span>
+                                    <span>Live in Production</span>
+                                </span>
+                            </div>
+                            
+                            
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Live Demo</span>
+                                <a href="https://plugins.omarchy.org/plugin.html?id=hazem.battery.display" target="_blank" rel="noopener noreferrer" class="sidebar-meta-value" style="color: var(--accent-green); text-decoration: underline;">
+                                    Open Live Demo &rarr;
+                                </a>
+                            </div>
+                            
+                            
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Documentation</span>
+                                <a href="https://github.com/Hazem-Ahmed-Salem/battery-display-profiles#readme" target="_blank" rel="noopener noreferrer" class="sidebar-meta-value" style="color: var(--accent-green); text-decoration: underline;">
+                                    View Docs &rarr;
+                                </a>
+                            </div>
+                            
+                            
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Repository</span>
+                                <a href="https://github.com/Hazem-Ahmed-Salem/battery-display-profiles" target="_blank" rel="noopener noreferrer" class="sidebar-meta-value" style="color: var(--accent-green); text-decoration: underline;">
+                                    GitHub Repository &rarr;
+                                </a>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">Technologies Used</div>
+                        <div class="card-tech-list" style="margin-top: 0;">
+                            <span class="tag tag-accent">Arch Linux</span><span class="tag tag-accent">Omarchy 4</span><span class="tag tag-accent">Hyprland</span><span class="tag tag-accent">Quickshell</span><span class="tag tag-accent">QML</span><span class="tag tag-accent">UPower</span><span class="tag tag-accent">D-Bus</span><span class="tag tag-accent">Hyprland IPC</span><span class="tag tag-accent">Lua Runtime Evaluation</span><span class="tag tag-accent">JSON Configuration</span>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">Technical Highlights</div>
+                        <ul class="sidebar-highlights-list">
+                            <li class="sidebar-highlight-item">Zero-polling reactive power-state tracking through Quickshell.Services.UPower</li><li class="sidebar-highlight-item">Automatic multi-monitor discovery and independent per-display profiles</li><li class="sidebar-highlight-item">Strict resolution preservation while changing only the refresh rate</li><li class="sidebar-highlight-item">Automatic AC and battery refresh-rate selection based on available hardware modes</li><li class="sidebar-highlight-item">Interactive Omarchy Quattro bar widget with monitor tabs and quick refresh controls</li><li class="sidebar-highlight-item">Self-healing configuration that validates saved display modes before applying them</li><li class="sidebar-highlight-item">Hotplug-aware monitor management with disconnected-display safety</li><li class="sidebar-highlight-item">MIT licensed open-source Omarchy plugin</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Adjacent Projects Navigation Footer -->
+            <div class="container project-detail-nav-footer" id="project-adjacent-nav-mount">
+                <div class="adjacent-nav-grid">
+                    <a href="../omarchy-power-display/" class="adjacent-nav-card adjacent-prev">
+                        <span class="adjacent-label">&larr; Previous Case Study</span>
+                        <span class="adjacent-title">Omarchy Power & Display</span>
+                    </a>
+                    <a href="../market-website/" class="adjacent-nav-card adjacent-next">
+                        <span class="adjacent-label">Next Case Study &rarr;</span>
+                        <span class="adjacent-title">Market Website</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <span class="mono" style="font-size: 0.825rem; color: var(--text-muted);">&copy; <span id="current-year">2026</span> Hazem Ahmed Salem. Built with standard web technologies.</span>
+            </div>
+            <div class="footer-right">
+                <a href="#main-header" class="btn btn-ghost btn-sm">
+                    <span>Back to Top &uarr;</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module">
+        import { initNavigation } from '../../js/navigation.js';
+        import { initProjectDetail } from '../../js/project-detail.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initNavigation();
+            initProjectDetail('battery-display-profiles');
+
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+        });
+    </script>
+</body>
+</html>

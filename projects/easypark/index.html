@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <!-- SEO Meta Tags -->
+    <title>EasyPark: Smart Parking Discovery System | Hazem Ahmed Salem</title>
+    <meta name="title" content="EasyPark: Smart Parking Discovery System | Hazem Ahmed Salem">
+    <meta name="description" content="A parking discovery backend designed to locate available parking spaces through map interfaces, geospatial coordinate calculations, and optimized backend-to-mobile communication.">
+    <meta name="author" content="Hazem Ahmed Salem">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://hazem-ahmed-salem.github.io/projects/easypark/">
+    <meta property="og:title" content="EasyPark: Smart Parking Discovery System | Hazem Ahmed Salem">
+    <meta property="og:description" content="A parking discovery backend designed to locate available parking spaces through map interfaces, geospatial coordinate calculations, and optimized backend-to-mobile communication.">
+    <meta property="og:image" content="../../assets/images/linkedin-banner.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="EasyPark: Smart Parking Discovery System | Hazem Ahmed Salem">
+    <meta property="twitter:description" content="A parking discovery backend designed to locate available parking spaces through map interfaces, geospatial coordinate calculations, and optimized backend-to-mobile communication.">
+    <meta property="twitter:image" content="../../assets/images/linkedin-banner.webp">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../../css/reset.css">
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/sections.css">
+    <link rel="stylesheet" href="../../css/projects.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+</head>
+<body data-project-slug="easypark">
+    <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+    <!-- Navigation Header -->
+    <header class="header-nav" id="main-header">
+        <div class="container nav-container">
+            <a href="../../index.html" class="nav-logo" aria-label="Hazem Salem Home">
+                <span>HAZEM SALEM</span>
+                <span class="nav-logo-tag">BACKEND</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="../../index.html#about" class="nav-link">About</a>
+                <a href="../../index.html#stack" class="nav-link">Stack</a>
+                <a href="../index.html" class="nav-link active">Projects</a>
+                <a href="../../index.html#education" class="nav-link">Education</a>
+                <a href="../../index.html#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://github.com/Hazem-Ahmed-Salem" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="GitHub Profile">
+                    <span>GitHub</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <button type="button" class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-backdrop" aria-hidden="true"></div>
+    <div class="mobile-nav-menu" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+        <a href="../../index.html#about" class="nav-link">About</a>
+        <a href="../../index.html#stack" class="nav-link">Technical Stack</a>
+        <a href="../index.html" class="nav-link active">All Projects</a>
+        <a href="../../index.html#education" class="nav-link">Education</a>
+        <a href="../../index.html#contact" class="nav-link">Contact</a>
+        <a href="https://github.com/Hazem-Ahmed-Salem" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top: 1.5rem;">
+            <span>GitHub Profile</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+    </div>
+
+    <main id="main-content">
+        <div id="project-detail-container">
+            <!-- Project Hero -->
+            <section class="project-detail-hero">
+                <div class="container" id="project-hero-mount">
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <a href="../../index.html">Home</a>
+                        <span class="breadcrumbs-sep">/</span>
+                        <a href="../index.html">Projects</a>
+                        <span class="breadcrumbs-sep">/</span>
+                        <span class="breadcrumbs-current">EasyPark</span>
+                    </nav>
+
+                    <div class="detail-badge-group">
+                        
+        <span class="tag tag-accent" style="font-weight: 600;">
+            Backend & APIs
+        </span>
+    
+                        
+        <span class="card-status status-warning">
+            Graduation Project
+        </span>
+    
+                        
+                    </div>
+
+                    <h1 class="detail-title">EasyPark: Smart Parking Discovery System</h1>
+                    <p class="detail-subtitle">High-throughput geospatial parking discovery backend built with FastAPI and PostgreSQL.</p>
+
+                    <div class="detail-hero-actions">
+                        
+                        
+        <span class="tag tag-red" style="font-weight: 600;">Internal Academic Repository (Graduation Project)</span>
+    
+                        <a href="../index.html" class="btn btn-ghost btn-sm">
+                            <span>&larr; All Projects</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Content Layout -->
+            <div class="container project-detail-layout">
+                <div class="detail-content-column" id="project-content-mount">
+                    
+
+                    <!-- 01. Overview -->
+                    <section class="detail-block" id="overview">
+                        <div class="detail-block-header">
+                            <span class="block-num">01</span>
+                            <h2>Project Overview</h2>
+                        </div>
+                        <div class="detail-prose">
+                            <p>EasyPark is an end-to-end smart parking discovery platform developed as a university graduation project. The system addresses urban traffic congestion caused by drivers searching for open parking spots. The backend services were engineered using FastAPI and PostgreSQL, providing low-latency geospatial query endpoints that mobile clients query as drivers navigate city streets.</p>
+                        </div>
+                    </section>
+
+                    <!-- 02 & 03. Problem & Solution Comparison -->
+                    <div class="detail-problem-solution-grid" id="problem-solution">
+                        <section class="detail-comparison-card card-problem" id="problem">
+                            <div class="detail-block-header">
+                                <span class="block-num">02</span>
+                                <h2>The Problem</h2>
+                            </div>
+                            <div class="detail-prose">
+                                <p>In dense metropolitan areas, cruising for parking contributes up to 30% of urban traffic and causes significant fuel waste and driver frustration. Existing map solutions often display parking lot locations but fail to provide real-time availability, spatial proximity filtering, and lightweight mobile communication suitable for unstable cellular connections.</p>
+                            </div>
+                        </section>
+
+                        <section class="detail-comparison-card card-solution" id="solution">
+                            <div class="detail-block-header">
+                                <span class="block-num">03</span>
+                                <h2>Engineering Solution</h2>
+                            </div>
+                            <div class="detail-prose">
+                                <p>Engineered a dedicated asynchronous backend service using FastAPI connected to PostgreSQL. The service accepts dynamic geographic coordinates and search radiuses from mobile applications, runs spatial bounding calculations, filters parking zones by current vacancy, and streams back lightweight, serialized JSON payloads within sub-100ms response times.</p>
+                            </div>
+                        </section>
+                    </div>
+
+                    <!-- 04. Architecture -->
+                    
+            <section class="detail-block" id="architecture">
+                <div class="detail-block-header">
+                    <span class="block-num">04</span>
+                    <h2>System Architecture &amp; Data Flow</h2>
+                </div>
+                <div class="detail-arch-box">
+                    <div class="arch-header">
+                        <span>SPATIAL QUERY & AVAILABILITY PIPELINE</span>
+                        <div class="code-dots"><span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span></div>
+                    </div>
+                    <div class="arch-flow-diagram">
+                        
+            <div class="arch-node">
+                <div class="arch-node-idx">01</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">Mobile Client Location Broadcast</div>
+                    <div class="arch-node-desc">Mobile client transmits GPS coordinates (lat/long) and viewport bounding box.</div>
+                </div>
+            </div>
+        
+            <div class="arch-node">
+                <div class="arch-node-idx">02</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">FastAPI Geospatial Ingestion</div>
+                    <div class="arch-node-desc">Asynchronous route handler validates spatial bounds and executes radius math.</div>
+                </div>
+            </div>
+        
+            <div class="arch-node">
+                <div class="arch-node-idx">03</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">PostgreSQL Proximity & State Filter</div>
+                    <div class="arch-node-desc">Spatial query filters candidate zones, checks live occupancy, and sorts by distance.</div>
+                </div>
+            </div>
+        
+            <div class="arch-node">
+                <div class="arch-node-idx">04</div>
+                <div class="arch-node-info">
+                    <div class="arch-node-title">Serialized Map Viewport Response</div>
+                    <div class="arch-node-desc">Compact JSON payload serialized and returned for zero-lag map pin rendering.</div>
+                </div>
+            </div>
+        
+                    </div>
+                </div>
+            </section>
+        
+
+                    <!-- 05. Key Features -->
+                    
+        <section class="detail-block" id="features">
+            <div class="detail-block-header">
+                <span class="block-num">05</span>
+                <h2>Key Technical Features</h2>
+            </div>
+            <ul class="features-checklist">
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Asynchronous endpoint handlers built on FastAPI for concurrent request throughput</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Geographic distance calculation and radius bounding box filtering</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Relational schema indexing parking facilities, rate tariffs, and real-time bay statuses</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Token-based authentication and role-based permissions for parking lot operators</span>
+                    </li>
+                
+                    <li class="feature-check-item">
+                        <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Optimized data serialization minimizing mobile cellular bandwidth consumption</span>
+                    </li>
+                
+            </ul>
+        </section>
+    
+
+                    <!-- 06. Challenges -->
+                    
+        <section class="detail-block" id="challenges">
+            <div class="detail-block-header">
+                <span class="block-num">06</span>
+                <h2>Engineering Challenges</h2>
+            </div>
+            <div class="challenges-grid">
+                
+                    <div class="challenge-card">
+                        <h3 class="challenge-title">
+                            <span style="color: var(--accent-green);">⚡</span>
+                            High-Frequency Spatial Proximity Queries
+                        </h3>
+                        <div class="challenge-part part-problem">
+                            <span class="challenge-part-label">The Challenge</span>
+                            <p>Handling frequent mobile client viewport movements required optimizing distance calculations to avoid expensive table scans on PostgreSQL.</p>
+                        </div>
+                        <div class="challenge-part part-solution">
+                            <span class="challenge-part-label">Engineering Resolution</span>
+                            <p>Implemented bounding-box pre-filtering on latitude and longitude before computing exact Euclidean distances, drastically reducing query latency under load.</p>
+                        </div>
+                    </div>
+                
+                    <div class="challenge-card">
+                        <h3 class="challenge-title">
+                            <span style="color: var(--accent-green);">⚡</span>
+                            Separating Static Metadata from Volatile Occupancy
+                        </h3>
+                        <div class="challenge-part part-problem">
+                            <span class="challenge-part-label">The Challenge</span>
+                            <p>Parking facility properties (names, addresses, operating hours) are static, while bay occupancy fluctuates every second.</p>
+                        </div>
+                        <div class="challenge-part part-solution">
+                            <span class="challenge-part-label">Engineering Resolution</span>
+                            <p>Decoupled relational schema into static lot definitions and a normalized live occupancy state table, enabling efficient caching and fast updates.</p>
+                        </div>
+                    </div>
+                
+            </div>
+        </section>
+    
+
+                    <!-- 07. Learnings -->
+                    
+        <section class="detail-block" id="learnings">
+            <div class="detail-block-header">
+                <span class="block-num">07</span>
+                <h2>What I Learned</h2>
+            </div>
+            <div class="learnings-callout">
+                <div class="learnings-callout-header">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                    <span>Key Takeaways</span>
+                </div>
+                <p>Deepened practical expertise in asynchronous Python programming (FastAPI / ASGI event loops), spatial indexing strategies in relational databases, and designing robust API contracts between mobile clients and backend microservices.</p>
+            </div>
+        </section>
+    
+                </div>
+
+                <!-- Sticky Metadata Sidebar -->
+                <aside class="detail-sidebar" id="project-sidebar-mount" aria-label="Project Metadata">
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">On This Page</div>
+                        <ul class="sidebar-toc-list">
+                        <li>
+                            <a href="#overview" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">01</span>
+                                <span>Project Overview</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#problem-solution" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">02</span>
+                                <span>Problem & Solution</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#architecture" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">04</span>
+                                <span>System Architecture</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#features" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">05</span>
+                                <span>Key Features</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#challenges" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">06</span>
+                                <span>Engineering Challenges</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#learnings" class="sidebar-toc-link">
+                                <span class="sidebar-toc-num">07</span>
+                                <span>What I Learned</span>
+                            </a>
+                        </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">Project Metadata</div>
+                        <div class="sidebar-meta-list">
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Domain</span>
+                                <span class="sidebar-meta-value">Backend & APIs</span>
+                            </div>
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Status</span>
+                                <span class="sidebar-meta-value">Graduation Project</span>
+                            </div>
+                            
+                            
+                            
+                            
+                            <div class="sidebar-meta-row">
+                                <span class="sidebar-meta-label">Availability</span>
+                                <span class="sidebar-meta-value" style="font-size: 0.8rem; color: var(--text-muted);">Internal Academic Repository (Graduation Project)</span>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">Technologies Used</div>
+                        <div class="card-tech-list" style="margin-top: 0;">
+                            <span class="tag tag-accent">Python</span><span class="tag tag-accent">FastAPI</span><span class="tag tag-accent">PostgreSQL</span><span class="tag tag-accent">SQLAlchemy</span><span class="tag tag-accent">Geospatial Data</span><span class="tag tag-accent">REST API</span><span class="tag tag-accent">Mobile Integration</span><span class="tag tag-accent">System Design</span>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <div class="sidebar-heading">Technical Highlights</div>
+                        <ul class="sidebar-highlights-list">
+                            <li class="sidebar-highlight-item">Asynchronous REST API architecture using FastAPI and ASGI</li><li class="sidebar-highlight-item">Geospatial coordinate calculations and radius-based bounding queries</li><li class="sidebar-highlight-item">Optimized JSON payloads tailored for real-time mobile map rendering</li><li class="sidebar-highlight-item">Relational database indexing separating static lot metadata from dynamic occupancy</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Adjacent Projects Navigation Footer -->
+            <div class="container project-detail-nav-footer" id="project-adjacent-nav-mount">
+                <div class="adjacent-nav-grid">
+                    <a href="../personal-blog/" class="adjacent-nav-card adjacent-prev">
+                        <span class="adjacent-label">&larr; Previous Case Study</span>
+                        <span class="adjacent-title">Blog Engine</span>
+                    </a>
+                    <a href="../aibak-ecommerce/" class="adjacent-nav-card adjacent-next">
+                        <span class="adjacent-label">Next Case Study &rarr;</span>
+                        <span class="adjacent-title">AiBAK E-Commerce</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <span class="mono" style="font-size: 0.825rem; color: var(--text-muted);">&copy; <span id="current-year">2026</span> Hazem Ahmed Salem. Built with standard web technologies.</span>
+            </div>
+            <div class="footer-right">
+                <a href="#main-header" class="btn btn-ghost btn-sm">
+                    <span>Back to Top &uarr;</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module">
+        import { initNavigation } from '../../js/navigation.js';
+        import { initProjectDetail } from '../../js/project-detail.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initNavigation();
+            initProjectDetail('easypark');
+
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+        });
+    </script>
+</body>
+</html>

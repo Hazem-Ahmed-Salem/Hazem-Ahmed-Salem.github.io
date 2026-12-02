@@ -1,0 +1,149 @@
+/* Responsive & Mobile-First Enhancements */
+
+/* Mobile Touch Target Standards */
+@media (pointer: coarse) {
+    .btn,
+    .nav-link,
+    .mobile-nav-toggle,
+    .tag,
+    .footer-link {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+}
+
+/* Prevent any horizontal overflow without breaking position: sticky */
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+/* Screen widths <= 480px (Narrow Mobile) */
+@media (max-width: 480px) {
+    .container {
+        width: calc(100% - 2rem);
+    }
+
+    .hero-title {
+        font-size: 2.25rem;
+    }
+
+    .hero-actions {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    .hero-stats {
+        gap: 1.25rem;
+        flex-direction: column;
+    }
+
+    .portrait-wrapper {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .portrait-meta-card {
+        position: static;
+        margin-top: 1rem;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .project-actions {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .project-actions .btn {
+        width: 100%;
+    }
+
+    .flow-split-paths {
+        grid-template-columns: 1fr;
+    }
+
+    .worker-stream {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 0.85rem;
+    }
+}
+
+/* Screen widths between 481px and 768px (Mobile & Small Tablet) */
+@media (max-width: 768px) {
+    .hero-section {
+        padding-top: calc(var(--nav-height) + 1.5rem);
+    }
+
+    .hero-visual {
+        order: -1;
+        margin-bottom: 1.5rem;
+    }
+
+    .portrait-wrapper {
+        max-width: 320px;
+    }
+
+    .about-quote {
+        font-size: 1.35rem;
+    }
+
+    .systems-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Ultra-wide screens (>= 1920px) */
+@media (min-width: 1920px) {
+    :root {
+        --container-max: 1360px;
+    }
+
+    .hero-title {
+        font-size: 4.8rem;
+    }
+
+    .portrait-wrapper {
+        max-width: 460px;
+    }
+}
+
+/* Print styles */
+@media print {
+    .header-nav,
+    .bg-grid-overlay,
+    .mobile-nav-toggle,
+    .mobile-nav-menu,
+    .mobile-nav-backdrop {
+        display: none !important;
+    }
+
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+
+    .card,
+    .project-card,
+    .system-card {
+        border: 1px solid #ccc !important;
+        background: #fff !important;
+        box-shadow: none !important;
+        color: #000 !important;
+        page-break-inside: avoid;
+    }
+}
